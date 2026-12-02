@@ -1,0 +1,7 @@
+# Debugging practice: identify and correct the error
+number = 10
+print("The number is:")
+
+# Corrected version:
+number = 10
+print("The number is:", number)
